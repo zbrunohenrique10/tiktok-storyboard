@@ -1,0 +1,13 @@
+node_modules
+.env
+.env.local
+.agent-serve
+memory
+# Runtime media from tool calls (keep fixtures/)
+media/
+fixtures/anchors/
+fixtures/anchor-meta.txt
+fixtures/anchors.json
+*.wav
+audio.json
+transcript.json
